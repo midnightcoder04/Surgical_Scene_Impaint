@@ -1,0 +1,6 @@
+# Ignore all files in models directory except specific ones
+models/*
+!models/discriminator_architecture
+!models/final predictions
+!models/generator_architecture
+!models/training_history
